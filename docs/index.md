@@ -13,9 +13,8 @@ date: 2026-10-22
 
 # 香港单身证明(寡佬证)样本与版式规范与辨识说明
 
-在跨境民事登记、涉港资产继承、境外独资企业设立以及内地房产买卖资质审查中，准确核验港方自然人的婚姻状态是规避法律风险的第一道关口。香港官方出具的“单身证明”，在香港法律框架下的标准名称为**《无结婚纪录证明书》**（Certificate of Absence of Marriage Record），而在民间及两地通婚、买房事务中，常被俗称为**“寡佬证”**或“单身公证”。 
+<img width="745" height="1024" alt="hkdszm" src="https://github.com/user-attachments/assets/5d73a05a-3841-4efe-bb19-61d26c46698c" />
 
-<img width="896" height="1200" alt="香港单身证明样本（无婚姻登记证明寡佬证样式图片）" src="https://github.com/user-attachments/assets/67a7ad40-51e1-4904-aecc-ac3c65e2b1dc" />
 
 为了帮助各涉外行政机关、司法鉴定机构及两地居民准确辨识文书真伪，本文将从版式设计、核心法例、防伪暗记、中国委托公证人加章转递机制等方面，签发的官方标准文本进行全方位透视与全景剖析。
 
