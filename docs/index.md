@@ -1,4 +1,4 @@
-# 香港单身证明(寡佬证)样本与版式规范与辨识说明
+# 香港单身证明(寡佬证)样本与版式规范
 
 <img width="745" height="1024" alt="hkdszm" src="https://github.com/user-attachments/assets/5d73a05a-3841-4efe-bb19-61d26c46698c" />
 
